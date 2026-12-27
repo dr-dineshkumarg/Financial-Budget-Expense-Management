@@ -63,6 +63,9 @@ The project uses Microsoft Excel 365 to clean, analyze, and visualize financial 
 - Category-wise Expense Analysis chart
 - Interactive Department, Category, and Region slicers
 
+## Dashboard Preview
+![Financial Budget and Expense Management Dashboard](Financial_Dashboard.png)
+
 ## Tools and Technologies
 - Microsoft Excel 365
 - Excel Tables
